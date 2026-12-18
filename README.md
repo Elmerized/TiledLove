@@ -13,7 +13,7 @@ project directory or save directory).
 ## Run the example game
 
 Run `love .` from this directory. The game loads `ExampleMap.tmx`; use the
-arrow keys to pan around the map and Escape to quit. The example uses
+arrow keys to pan around the map. The example uses
 `main.lua`, `conf.lua`, and the included map and tileset files.
 
 ```lua
